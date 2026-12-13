@@ -1,0 +1,2 @@
+# замените /absolute/path/to/hw4 на абсолютный путь к проекту
+*/5 * * * * cd /absolute/path/to/hw4 && /absolute/path/to/hw4/.venv/bin/python -m jobs.moderation_monitor >> /absolute/path/to/hw4/logs/moderation_monitor_cron.log 2>&1
